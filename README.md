@@ -6,7 +6,7 @@ Use them at your own risk.
 ## Table of Contents
 
 - [Skills](#skills)
-  - [GitHub PRs](#github-prs)
+  - [GitHub workflow](#github-workflow)
   - [Writing docs](#writing-docs)
 - [Prompts](#prompts)
   - [Set up GitHub Actions](#set-up-github-actions)
@@ -17,13 +17,13 @@ Use them at your own risk.
 Run the install command from the root of your target project. If prompted, select the agents that should use the skill.
 [Skills CLI reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add)
 
-### GitHub PRs
+### GitHub workflow
 
-[GitHub PRs](skills/github-prs/SKILL.md) covers `issue/<short-name>` branches, Conventional Commits,
-and pull requests into `main`.
+[GitHub workflow](skills/github-workflow/SKILL.md) covers `<type>/<short-name>` branches, Conventional Commits,
+local checks, and pull requests into `main`.
 
 ```bash
-npx skills add nikitakiselev/agent-skills --skill github-prs
+npx skills add nikitakiselev/agent-skills --skill github-workflow
 ```
 
 ### Writing docs

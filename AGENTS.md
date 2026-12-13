@@ -2,7 +2,7 @@
 
 ## GitHub workflow
 
-Read and apply [`github-prs`](skills/github-prs/SKILL.md) when working with branches, commits, or pull requests
+Read and apply [`github-workflow`](skills/github-workflow/SKILL.md) when working with branches, commits, or PRs
 in this repository. Submit changes to `main` through a pull request.
 
 ## Documentation
